@@ -1,0 +1,674 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffe6f0,#e6f7ff);
+animation:fadeIn 1s ease-in;
+}
+
+
+
+/* ================= HEADER ================= */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+background:white;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.logo{
+font-size:24px;
+font-weight:600;
+color:#ff6b9a;
+}
+
+nav a{
+margin-left:25px;
+text-decoration:none;
+color:#444;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#ff6b9a;
+transform:scale(1.1);
+}
+
+
+
+/* ================= HERO ================= */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:70px;
+}
+
+.hero-text h1{
+font-size:42px;
+color:#444;
+margin-bottom:15px;
+}
+
+.hero-text p{
+font-size:18px;
+margin-bottom:25px;
+color:#555;
+}
+
+.hero-text button{
+background:#ff6b9a;
+border:none;
+padding:12px 30px;
+color:white;
+font-size:16px;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.hero-text button:hover{
+background:#ff3f7c;
+transform:scale(1.1);
+}
+
+
+
+/* HERO IMAGE */
+
+.hero-image img{
+width:420px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:float 4s ease-in-out infinite;
+}
+
+
+
+/* ================= SERVICES ================= */
+
+.services{
+padding:60px;
+text-align:center;
+}
+
+.services h2{
+font-size:32px;
+margin-bottom:40px;
+color:#444;
+}
+
+.cards{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.card{
+background:white;
+padding:30px;
+width:220px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px) scale(1.05);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+.icon{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.card h3{
+margin-bottom:10px;
+}
+
+
+
+/* ================= FOOTER ================= */
+
+footer{
+text-align:center;
+padding:20px;
+background:#ff6b9a;
+color:white;
+margin-top:50px;
+}
+
+
+
+/* ================= APPOINTMENT PAGE ================= */
+
+.appointment-section{
+padding:70px 5%;
+}
+
+.appointment-heading{
+text-align:center;
+margin-bottom:40px;
+}
+
+.appointment-heading h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.appointment-heading p{
+font-size:17px;
+color:#555;
+}
+
+.appointment-content{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:70px;
+flex-wrap:wrap;
+}
+
+.appointment-form{
+background:white;
+padding:35px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+width:360px;
+animation:fadeUp 1s ease;
+}
+
+.appointment-form h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+.appointment-form input,
+.appointment-form select,
+.appointment-form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+border:1px solid #ddd;
+transition:0.3s;
+}
+
+.appointment-form input:focus,
+.appointment-form textarea:focus{
+border-color:#ff6b9a;
+box-shadow:0 0 5px rgba(255,107,154,0.5);
+outline:none;
+}
+
+.appointment-form textarea{
+height:80px;
+}
+
+.appointment-form button{
+width:100%;
+padding:12px;
+background:#ff6b9a;
+border:none;
+color:white;
+border-radius:30px;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.appointment-form button:hover{
+background:#ff3f7c;
+transform:scale(1.05);
+}
+
+.appointment-image img{
+width:420px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:float 4s ease-in-out infinite;
+}
+
+
+
+/* ================= DOCTORS PAGE ================= */
+
+.doctor-section{
+padding:70px 5%;
+text-align:center;
+}
+
+.doctor-section h1{
+font-size:36px;
+margin-bottom:10px;
+}
+
+.doctor-section p{
+color:#555;
+margin-bottom:40px;
+}
+
+.doctor-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+.doctor-card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+width:250px;
+transition:0.3s;
+}
+
+.doctor-card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+.doctor-card img{
+width:150px;
+height:150px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+.doctor-card h3{
+margin-bottom:5px;
+}
+
+.doctor-card p{
+color:#777;
+}
+
+
+
+/* ================= PET PAGE ================= */
+
+.add-pet{
+padding:60px;
+text-align:center;
+}
+
+.add-pet h2{
+margin-bottom:30px;
+font-size:32px;
+}
+
+.add-pet form{
+background:white;
+padding:30px;
+width:350px;
+margin:auto;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+display:flex;
+flex-direction:column;
+gap:15px;
+animation:fadeUp 1s ease;
+}
+
+.add-pet input{
+padding:12px;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.add-pet button{
+padding:12px;
+background:#ff6b9a;
+color:white;
+border:none;
+border-radius:30px;
+cursor:pointer;
+font-size:16px;
+transition:0.3s;
+}
+
+.add-pet button:hover{
+background:#ff3f7c;
+transform:scale(1.05);
+}
+
+
+
+/* PET CARDS */
+
+.pets{
+padding:60px;
+text-align:center;
+}
+
+.pets h2{
+font-size:32px;
+margin-bottom:40px;
+}
+
+.pet-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.pet-card{
+background:white;
+padding:20px;
+width:220px;
+border-radius:20px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.pet-card:hover{
+transform:translateY(-10px) scale(1.05);
+}
+
+.pet-card img{
+width:120px;
+height:120px;
+border-radius:50%;
+object-fit:cover;
+margin-bottom:15px;
+}
+
+
+
+/* ================= LOGIN PAGE ================= */
+
+.login-section{
+padding:70px 5%;
+}
+
+.login-heading{
+text-align:center;
+margin-bottom:50px;
+}
+
+.login-heading h1{
+font-size:36px;
+margin-bottom:10px;
+color:#444;
+}
+
+.login-heading p{
+color:#666;
+font-size:17px;
+}
+
+.login-container{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:70px;
+flex-wrap:wrap;
+}
+
+.login-form{
+background:white;
+padding:40px;
+width:350px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+text-align:center;
+animation:fadeUp 1s ease;
+}
+
+.login-form input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.login-form button{
+width:100%;
+padding:12px;
+background:#ff6b9a;
+border:none;
+color:white;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.login-form button:hover{
+background:#ff3f7c;
+transform:scale(1.05);
+}
+
+.login-image img{
+width:420px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:float 4s ease-in-out infinite;
+}
+
+
+
+/* ================= REGISTER PAGE ================= */
+
+.register-section{
+padding:70px 5%;
+}
+
+.register-container{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:70px;
+flex-wrap:wrap;
+}
+
+.register-image img{
+width:420px;
+border-radius:25px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+animation:float 4s ease-in-out infinite;
+}
+
+.register-form{
+background:white;
+padding:35px;
+width:360px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+animation:fadeUp 1s ease;
+}
+
+.register-form input{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+
+
+/* ================= CONTACT PAGE ================= */
+
+.contact-section{
+padding:70px 5%;
+}
+
+.contact-container{
+display:flex;
+justify-content:center;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.contact-info,
+.contact-form{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+animation:fadeUp 1s ease;
+}
+
+.contact-form input,
+.contact-form textarea{
+width:100%;
+padding:12px;
+margin:10px 0;
+border-radius:10px;
+border:1px solid #ddd;
+}
+
+.contact-form button{
+width:100%;
+padding:12px;
+background:#ff6b9a;
+border:none;
+color:white;
+border-radius:30px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact-form button:hover{
+background:#ff3f7c;
+transform:scale(1.05);
+}
+
+/* ================= SOFT PAGE FADE ================= */
+
+body{
+animation:pageFade 0.8s ease;
+}
+
+@keyframes pageFade{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+
+
+/* ================= SOFT CARD HOVER ================= */
+
+.card,
+.doctor-card,
+.pet-card{
+transition:all 0.3s ease;
+}
+
+.card:hover,
+.doctor-card:hover,
+.pet-card:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* ================= PAGE FADE ANIMATION ================= */
+
+body{
+animation:fadePage 1s ease;
+}
+
+@keyframes fadePage{
+from{
+opacity:0;
+}
+to{
+opacity:1;
+}
+}
+
+
+/* ================= CARD HOVER ANIMATION ================= */
+
+.card,
+.doctor-card,
+.pet-card{
+transition:transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover,
+.doctor-card:hover,
+.pet-card:hover{
+transform:translateY(-10px);
+box-shadow:0 15px 30px rgba(0,0,0,0.2);
+}
+
+
+/* ================= BUTTON HOVER ANIMATION ================= */
+
+button{
+transition:transform 0.2s ease;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+
+/* ================= IMAGE FLOAT ANIMATION ================= */
+
+.hero-image img,
+.appointment-image img,
+.login-image img,
+.register-image img{
+animation:floatImage 4s ease-in-out infinite;
+}
+
+@keyframes floatImage{
+
+0%{
+transform:translateY(0px);
+}
+
+50%{
+transform:translateY(-10px);
+}
+
+100%{
+transform:translateY(0px);
+}
+
+}
+
+
+/* ================= NAV LINK HOVER ================= */
+
+nav a{
+transition:color 0.3s ease;
+}
+
+nav a:hover{
+color:#ff6b9a;
+}
+
+
+/* ================= INPUT FOCUS ================= */
+
+input:focus,
+textarea:focus,
+select:focus{
+border-color:#ff6b9a;
+box-shadow:0 0 5px rgba(255,107,154,0.4);
+outline:none;
+}
